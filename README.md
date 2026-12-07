@@ -1,5 +1,4 @@
-# Printer-Job-Scheduling-System
-Printer Job Scheduling System using Circular Queue in C
+
 # Printer Job Scheduling System
 
 A menu-driven Printer Job Scheduling System developed using C Programming and Circular Queue.
