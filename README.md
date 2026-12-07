@@ -27,4 +27,4 @@ A menu-driven Printer Job Scheduling System developed using C Programming and Ci
 Circular Queue is used to manage printer jobs efficiently. Jobs are processed according to the FIFO principle.
 
 ## Author
-Avinash Puri Goswami
+Aditya Yadav
